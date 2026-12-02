@@ -822,11 +822,11 @@ function Submission() {
 
         <div className="relative max-w-7xl mx-auto px-6">
           <span className="inline-block text-s font-semibold tracking-widest text-yellow-400 uppercase mb-3">
-            ICSISDG 2026
+            ICSISDG 2027
           </span>
           <h1 className="text-5xl font-bold">Submission </h1>
           <p className="mt-4 text-xl text-red-100">
-            Paper submission process for ICSISDG 2026.
+            Paper submission process for ICSISDG 2027.
           </p>
         </div>
       </section>
@@ -1020,7 +1020,7 @@ function Submission() {
             Acceptance Criteria for Papers
           </h2>
           <p className="text-gray-600 text-center mb-12">
-            Papers submitted to ICSISDG 2026 will be evaluated against the
+            Papers submitted to ICSISDG 2027 will be evaluated against the
             following criteria
           </p>
           <div className="space-y-4">

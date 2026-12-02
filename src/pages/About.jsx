@@ -8,9 +8,9 @@ function About() {
       <section className="bg-gradient-to-r from-red-900 via-red-700 to-red-800 text-white py-10">
         <div className="max-w-7xl mx-auto px-6">
           <span className="inline-block text-s font-semibold tracking-widest text-yellow-400 uppercase mb-3">
-            ICSISDG 2026
+            ICSISDG 2027
           </span>
-          <h1 className="text-5xl font-bold">About ICSISDG 2026</h1>
+          <h1 className="text-5xl font-bold">About ICSISDG 2027</h1>
           <p className="mt-4 text-xl text-gray-200">
             The Conference on Smart Innovation for Sustainable Development Goals
           </p>
@@ -27,7 +27,7 @@ function About() {
               </h2>
               <p className="text-gray-600 leading-8 mb-6">
                 The Conference on Smart Innovation for Sustainable Development
-                Goals (ICSISDG 2026) is dedicated to bringing together
+                Goals (ICSISDG 2027) is dedicated to bringing together
                 researchers, academicians, students, and industry professionals
                 from around the globe to present innovative research and
                 exchange ideas on emerging technologies and their applications.

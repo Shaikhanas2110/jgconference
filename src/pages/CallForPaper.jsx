@@ -107,12 +107,12 @@ function CallForPaper() {
   ];
 
   const importantDates = [
-    ["Due date for submission", "7 November 2026"],
-    ["Notification of acceptance", "21 November 2026"],
-    ["Registration deadline", "28 November 2026"],
-    ["Camera-ready paper submission due", "5 December 2026"],
-    ["Conference schedule", "16 December 2026"],
-    ["Conference starts on", "23 December 2026"],
+    ["Due date for submission", "15 December 2026"],
+    ["Notification of acceptance", "21 December 2026"],
+    ["Registration deadline", "26 December 2026"],
+    ["Camera-ready paper submission due", "5 January 2027"],
+    ["Conference schedule", "8 January 2027"],
+    ["Conference starts on", "16-17 January 2027"],
   ];
 
   const [openTrack, setOpenTrack] = useState(1);
@@ -826,11 +826,11 @@ function CallForPaper() {
 
         <div className="relative max-w-7xl mx-auto px-6">
           <span className="inline-block text-s font-semibold tracking-widest text-yellow-400 uppercase mb-3">
-            ICSISDG 2026
+            ICSISDG 2027
           </span>
           <h1 className="text-5xl font-bold">Call For Papers</h1>
           <p className="mt-4 text-xl text-red-100">
-            Submit Your Research for ICSISDG 2026
+            Submit Your Research for ICSISDG 2027
           </p>
         </div>
       </section>
@@ -844,7 +844,7 @@ function CallForPaper() {
             </h2>
             <p className="text-gray-600 leading-8 mb-4">
               This Conference on Smart Innovation for Sustainable Development
-              Goals (ICSISDG 2026) invites authors to submit original,
+              Goals (ICSISDG 2027) invites authors to submit original,
               unpublished research papers on topics related to emerging
               technologies and their applications toward achieving sustainable
               development.

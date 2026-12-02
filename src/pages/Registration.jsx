@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useCallback } from "react";
 import { FaArrowRight, FaLock, FaSpinner } from "react-icons/fa";
+import qr from "../assets/registration-qr.jpeg";
 
 const API_BASE_URL =
   import.meta.env.VITE_API_BASE_URL || "http://localhost:5000";
@@ -51,6 +52,10 @@ function Registration() {
       category: "Industrial Expert",
       india: "₹ 6,000 /-",
     },
+    {
+      category: "Foreign",
+      india: "$ 75 /-",
+    },
   ];
 
   const indianFees = [
@@ -59,6 +64,10 @@ function Registration() {
     {
       category: "Industrial Expert",
       fee: "INR 6,000",
+    },
+    {
+      category: "Foreign",
+      fee: "$ 75",
     },
   ];
 
@@ -159,7 +168,7 @@ function Registration() {
           key: orderData.keyId,
           amount: orderData.amount,
           currency: orderData.currency,
-          name: "ICSISDG 2026",
+          name: "ICSISDG 2027",
           description: `Registration - ${orderData.planLabel}`,
           order_id: orderData.orderId,
           prefill: {
@@ -938,11 +947,11 @@ function Registration() {
 
         <div className="relative max-w-7xl mx-auto px-6">
           <span className="inline-block text-s font-semibold tracking-widest text-yellow-400 uppercase mb-3">
-            ICSISDG 2026
+            ICSISDG 2027
           </span>
           <h1 className="text-5xl font-bold">Registration</h1>
           <p className="mt-4 text-xl text-red-100">
-            Join us for ICSISDG 2026 - 28 November 2026
+            Join us for ICSISDG 2027 - 28 November 2026
           </p>
         </div>
       </section>
@@ -956,19 +965,22 @@ function Registration() {
             </h2>
             <p className="text-gray-600 leading-8">
               On behalf of the Organizing Committee of{" "}
-              <span className="font-bold text-red-800">ICSISDG 2026</span>, we
+              <span className="font-bold text-red-800">ICSISDG 2027</span>, we
               take pleasure in inviting you to the{" "}
               <span className="font-bold text-red-800">
                 The Conference on Smart Innovation for Sustainable Development
                 Goals
               </span>
               , to be held on{" "}
-              <span className="font-bold text-red-800">23-24 December 2026</span>.
+              <span className="font-bold text-red-800">
+                16-17 January 2027
+              </span>
+              .
             </p>
           </div>
 
           {/* Registration Category and Fees - Indian Delegates Table */}
-          <div className="flex justify-center">
+          <div className="flex flex-col lg:flex-row items-center lg:items-center justify-center gap-10">
             <div className="w-full max-w-xl rounded-2xl overflow-hidden bg-white shadow-lg border border-gray-100">
               <div className="bg-gradient-to-r from-red-900 to-red-950 px-8 py-6">
                 <h3 className="text-2xl font-bold text-white text-center">
@@ -1003,34 +1015,25 @@ function Registration() {
                 </ul>
               </div>
             </div>
+
+            {/* QR Code - Scan & Register */}
+            <div className="flex flex-col items-center text-center">
+              <span className="inline-block bg-gradient-to-r from-red-900 to-red-950 text-white text-sm font-semibold px-6 py-2 rounded-full shadow-md mb-4">
+                Scan QR &amp; Register Now
+              </span>
+              <div className="bg-white border-2 border-yellow-400 rounded-xl shadow-lg p-3">
+                <img
+                  src={qr}
+                  alt="Scan QR code to register for ICSISDG 2027"
+                  className="w-48 h-48 object-contain"
+                />
+              </div>
+              <p className="text-xs text-gray-500 mt-3">
+                *Registration fees is non-refundable
+              </p>
+            </div>
           </div>
 
-          {/* Deadline notice */}
-          <div className="bg-red-50 border border-red-100 rounded-xl px-8 py-5 mt-10 text-center">
-            <p className="text-red-800">
-              <span className="font-bold">Important:</span> Registration window
-              opening soon!
-              {/* <a
-                href="#register-form"
-                onClick={scrollToRegisterForm}
-                className="font-bold underline decoration-red-300 hover:text-red-900"
-              >
-                {registrationDeadline}
-              </a> */}
-              .
-            </p>
-          </div>
-
-          {/* Proceed to Registration */}
-          <div className="flex justify-center mt-10">
-            <a
-              href="#register-form"
-              onClick={scrollToRegisterForm}
-              className="inline-flex items-center gap-2 bg-yellow-400 text-red-900 font-bold px-8 py-4 rounded-full shadow-lg hover:bg-yellow-300 hover:shadow-yellow-400/40 transition-all duration-300"
-            >
-              Registration Opening Soon <FaArrowRight />
-            </a>
-          </div>
 
           {/* Notes */}
           <div className="bg-yellow-50 border-l-4 border-yellow-400 rounded-lg p-8 mt-10">

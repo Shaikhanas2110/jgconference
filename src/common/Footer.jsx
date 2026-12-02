@@ -17,7 +17,7 @@ function Footer() {
           />
           <p className="mt-6 text-gray-200 leading-7">
             ICSISDG Conference on Smart Innovation for Sustainable Development
-            Goals (ICSISDG 2026). Bringing together researchers, academicians
+            Goals (ICSISDG 2027). Bringing together researchers, academicians
             and industry professionals from around the globe.
           </p>
         </div>

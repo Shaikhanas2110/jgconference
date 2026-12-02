@@ -26,7 +26,7 @@ function App() {
   return (
     <BrowserRouter>
       <>
-        <DeadlinePopup />
+        {/* <DeadlinePopup /> */}
         <ScrollToTop />
         <Navbar />
         <Routes>

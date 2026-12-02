@@ -754,7 +754,7 @@ function PaperStatus() {
 
         <div className="relative max-w-7xl mx-auto px-6">
           <span className="inline-block text-s font-semibold tracking-widest text-yellow-400 uppercase mb-3">
-            ICSISDG 2026
+            ICSISDG 2027
           </span>
           <h1 className="text-5xl font-bold">Paper Status Tracker</h1>
           <p className="mt-4 text-xl text-red-100">

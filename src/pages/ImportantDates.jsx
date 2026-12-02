@@ -6,30 +6,30 @@ function ImportantDates() {
   const dates = [
     {
       title: "Due Date For Submission",
-      date: "7 November 2026",
+      date: "15 December 2026",
       highlight: true,
     },
     {
       title: "Notification of Acceptance",
-      date: "21 November 2026",
+      date: "21 December 2026",
       highlight: false,
     },
     {
       title: "Registration Deadline",
-      date: "28 November 2026",
+      date: "26 December 2026",
       highlight: true,
     },
     {
       title: "Camera-Ready Paper Submission Due",
-      date: "5 December 2026",
+      date: "5 January 2027",
       highlight: false,
     },
     {
       title: "Conference Schedule Release",
-      date: "16 December 2026",
+      date: "08 January 2027",
       highlight: true,
     },
-    { title: "Conference Dates", date: "23-24 December 2026", highlight: false },
+    { title: "Conference Dates", date: "16-17 January 2027", highlight: false },
   ];
 
   return (
@@ -741,11 +741,11 @@ function ImportantDates() {
 
         <div className="relative max-w-7xl mx-auto px-6">
           <span className="inline-block text-s font-semibold tracking-widest text-yellow-400 uppercase mb-3">
-            ICSISDG 2026
+            ICSISDG 2027
           </span>
           <h1 className="text-5xl font-bold">Important Dates</h1>
           <p className="mt-4 text-xl text-red-100">
-            Key deadlines for ICSISDG 2026
+            Key deadlines for ICSISDG 2027
           </p>
         </div>
       </section>
@@ -756,7 +756,7 @@ function ImportantDates() {
           <div className="bg-white rounded-xl shadow-lg p-8 mb-10">
             <p className="text-gray-600 leading-8">
               On behalf of the Organizing Committee of{" "}
-              <span className="font-bold text-red-800">ICSISDG 2026</span>, we
+              <span className="font-bold text-red-800">ICSISDG 2027</span>, we
               take pleasure in inviting you to the{" "}
               <span className="font-bold text-red-800">
                 International Conference on Smart Innovation for Sustainable
@@ -823,7 +823,7 @@ function ImportantDates() {
           <div className="bg-red-50 border-l-4 border-yellow-400 rounded-lg p-8">
             <p className="text-gray-700 leading-8">
               The Conference on Smart Innovation for Sustainable Development
-              Goals (ICSISDG 2026) aims to bring together researchers,
+              Goals (ICSISDG 2027) aims to bring together researchers,
               academicians, industry professionals, and students from around the
               globe to discuss advancements, challenges, and opportunities in
               emerging technologies. The conference provides a platform for

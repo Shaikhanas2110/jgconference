@@ -712,11 +712,11 @@ function Publication() {
 
         <div className="relative max-w-7xl mx-auto px-6">
           <span className="inline-block text-s font-semibold tracking-widest text-yellow-400 uppercase mb-3">
-            ICSISDG 2026
+            ICSISDG 2027
           </span>
           <h1 className="text-5xl font-bold">Publication</h1>
           <p className="mt-4 text-xl text-red-100">
-            Publication & Indexing details for ICSISDG 2026
+            Publication & Indexing details for ICSISDG 2027
           </p>
         </div>
       </section>
@@ -794,7 +794,7 @@ function Publication() {
           <div className="bg-red-50 border-l-4 border-yellow-400 rounded-lg p-8">
             <p className="text-gray-700 leading-8">
               The Conference on Smart Innovation for Sustainable Development
-              Goals (ICSISDG 2026) aims to bring together researchers,
+              Goals (ICSISDG 2027) aims to bring together researchers,
               academicians, industry professionals, and thought leaders from
               around the globe to discuss advancements, challenges, and
               opportunities in the rapidly evolving domains of smart

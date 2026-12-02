@@ -870,11 +870,11 @@ function Tracks() {
 
         <div className="relative max-w-7xl mx-auto px-6">
           <span className="inline-block text-s font-semibold tracking-widest text-yellow-400 uppercase mb-3">
-            ICSISDG 2026
+            ICSISDG 2027
           </span>
           <h1 className="text-4xl md:text-5xl font-bold">Technical Tracks</h1>
           <p className="mt-4 text-lg md:text-xl text-red-100 max-w-2xl">
-            Explore the official research tracks of ICSISDG 2026.
+            Explore the official research tracks of ICSISDG 2027.
           </p>
         </div>
       </section>
