@@ -12,8 +12,9 @@ import image from "../assets/image.jpeg";
 import about from "../assets/about2.jpeg";
 import banner1 from "../assets/banner1.png";
 import banner2 from "../assets/b2.jpg";
-import banner3 from "../assets/b3.jpg";
+import banner3 from "../assets/gujcoc.png";
 import banner4 from "../assets/banner4.png";
+import banner5 from "../assets/icacs.png";
 // import banner4 from "../assets/b4.jpeg";
 
 function Home() {
@@ -199,7 +200,7 @@ function Home() {
               </div>
               <div className="flex items-center gap-2">
                 <FaCalendar className="text-yellow-400" />
-                <span>16 &ndash; 17 December, 2027</span>
+                <span>16 &ndash; 17 January, 2027</span>
               </div>
             </div>
 
@@ -263,6 +264,11 @@ function Home() {
                 src={banner4}
                 alt="Springer Nature"
                 className="h-14 w-auto object-contain"
+              />
+              <img
+                src={banner5}
+                alt="Springer Nature"
+                className="h-20 ml-10 w-auto object-contain"
               />
             </div>
           </div>
@@ -336,6 +342,16 @@ function Home() {
               alt="Gujarat Council on Science and Technology"
               className="h-12 w-12 object-contain"
             />
+            <img
+              src={banner4}
+              alt="Gujarat Council on Science and Technology"
+              className="h-12 w-12 object-contain"
+            />
+            <img
+              src={banner5}
+              alt="Gujarat Council on Science and Technology"
+              className="h-12 w-12 object-contain"
+            />
           </div>
         </div>
 
@@ -354,9 +370,9 @@ function Home() {
           `}</style>
           <div className="icsisdg-marquee-track">
             <span className="whitespace-nowrap px-8 text-sm font-semibold text-red-900">
-              {/* <span className="mr-3 rounded-full bg-red-800 px-3 py-0.5 text-white">
+              <span className="mr-3 rounded-full bg-red-800 px-3 py-0.5 text-white">
                 DEADLINE EXTENDED
-              </span> */}
+              </span>
               Paper submission is now open until 15th December 2026 &mdash;
               submit your research today! &nbsp;&bull;&nbsp; High Quality papers
               will be submitted for publication in the Scopus/WoS -indexed
@@ -490,7 +506,7 @@ function Home() {
 
             <p className="text-gray-700 leading-8 mb-4">
               The Conference on Smart Innovation for Sustainable Development
-              Goals (ICSISDG 2026) offers a global platform for academics,
+              Goals (ICSISDG 2027) offers a global platform for academics,
               researchers, industry professionals, scientists, and scholars to
               present innovative research, exchange ideas, and explore emerging
               technologies that support the Sustainable Development Goals
@@ -522,6 +538,19 @@ function Home() {
           <h2 className="text-center text-4xl font-bold text-red-800 mb-16">
             Important Dates
           </h2>
+          <style>{`
+            @keyframes icsisdgDeadlineGlow {
+              0%   { box-shadow: 0 0 0 0 rgba(153, 27, 27, 0.55); }
+              70%  { box-shadow: 0 0 0 16px rgba(153, 27, 27, 0); }
+              100% { box-shadow: 0 0 0 0 rgba(153, 27, 27, 0); }
+            }
+            .icsisdg-deadline-glow {
+              animation: icsisdgDeadlineGlow 2s ease-out infinite;
+            }
+            @media (prefers-reduced-motion: reduce) {
+              .icsisdg-deadline-glow { animation: none; }
+            }
+          `}</style>
           <div className="relative">
             <div
               className="absolute left-0 right-0 h-1 bg-yellow-400"
@@ -529,7 +558,7 @@ function Home() {
             ></div>
             <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4 lg:gap-3">
               {[
-                ["15 Dec 2026", "Submission Deadline"],
+                ["15 Dec 2026", "Submission Deadline", true],
                 ["21 Dec 2026", "Acceptance Notification"],
                 ["26 Dec 2026", "Registration Deadline"],
                 ["5 Jan 2027", "Camera Submission"],
@@ -537,10 +566,27 @@ function Home() {
                 ["16-17 Jan 2027", "Conference Starts"],
               ].map((d, i) => (
                 <div key={i} className="flex flex-col items-center h-full">
-                  <div className="w-4 h-4 rounded-full shadow-md relative z-10 mb-6 bg-yellow-400"></div>
-                  <div className="relative rounded-2xl shadow-lg px-2 py-6 text-center w-full flex-1 flex flex-col justify-center bg-white">
+                  <div
+                    className={`w-4 h-4 rounded-full shadow-md relative z-10 mb-6 ${
+                      d[2]
+                        ? "bg-white border-2 border-yellow-400"
+                        : "bg-yellow-400"
+                    }`}
+                  ></div>
+                  <div
+                    className={`relative rounded-2xl shadow-lg px-2 py-6 text-center w-full flex-1 flex flex-col justify-center ${
+                      d[2] ? "bg-red-800 icsisdg-deadline-glow" : "bg-white"
+                    }`}
+                  >
+                    {d[2] && (
+                      <span className="absolute -top-3 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-yellow-400 px-3 py-0.5 text-[10px] font-bold tracking-wide text-white">
+                        EXTENDED
+                      </span>
+                    )}
                     <p className={`font-bold text-yellow-500`}>{d[0]}</p>
-                    <p className="mt-3 text-sm lg:text-[13px] xl:text-sm lg:whitespace-nowrap text-gray-700">
+                    <p
+                      className={`mt-3 text-sm lg:text-[13px] xl:text-sm lg:whitespace-nowrap ${d[2] ? "text-white font-semibold" : "text-gray-700"}`}
+                    >
                       {d[1]}
                     </p>
                   </div>

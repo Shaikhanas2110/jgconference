@@ -7,31 +7,30 @@ function ImportantDates() {
     {
       title: "Due Date For Submission",
       date: "15 December 2026",
-      highlight: true,
+      highlight: false,
     },
     {
       title: "Notification of Acceptance",
       date: "21 December 2026",
-      highlight: false,
+      highlight: true,
     },
     {
       title: "Registration Deadline",
       date: "26 December 2026",
-      highlight: true,
+      highlight: false,
     },
     {
       title: "Camera-Ready Paper Submission Due",
       date: "5 January 2027",
-      highlight: false,
+      highlight: true,
     },
     {
       title: "Conference Schedule Release",
       date: "08 January 2027",
-      highlight: true,
+      highlight: false,
     },
     { title: "Conference Dates", date: "16-17 January 2027", highlight: false },
   ];
-  
 
   return (
     <>

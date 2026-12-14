@@ -87,7 +87,7 @@ function Footer() {
             <div className="flex gap-3">
               <MdPhone className="text-yellow-400 text-xl" />
               <p>
-                +91 94090 56589<br></br>+91 79841 14602
+                +91 94090 56589<br></br>+91 89808 97286
               </p>
             </div>
             <div className="flex gap-3">

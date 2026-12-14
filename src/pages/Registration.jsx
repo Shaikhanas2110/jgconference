@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useCallback } from "react";
+import React, { useState, useEffect, useCallback, useRef } from "react";
 import { FaArrowRight, FaLock, FaSpinner } from "react-icons/fa";
 import qr from "../assets/registration-qr.jpeg";
 
@@ -35,8 +35,21 @@ function Registration() {
   const [paymentState, setPaymentState] = useState("idle");
   const [errorMessage, setErrorMessage] = useState("");
 
+  const feesSectionRef = useRef(null);
+
   useEffect(() => {
     loadRazorpayScript();
+  }, []);
+
+  // Auto-scroll to the Indian Delegates + QR section when the page opens
+  useEffect(() => {
+    const timer = setTimeout(() => {
+      feesSectionRef.current?.scrollIntoView({
+        behavior: "smooth",
+        block: "start",
+      });
+    }, 150);
+    return () => clearTimeout(timer);
   }, []);
 
   const feeTable = [
@@ -79,7 +92,6 @@ function Registration() {
     "The paper will be considered only when full registration is received.",
     "No refunds after acceptance and registration.",
     "Publisher may reject papers failing to meet quality standards.",
-    "Tea/coffee, high tea & working lunch will be provided on the conference day.",
   ];
 
   const policies = [
@@ -951,7 +963,7 @@ function Registration() {
           </span>
           <h1 className="text-5xl font-bold">Registration</h1>
           <p className="mt-4 text-xl text-red-100">
-            Join us for ICSISDG 2027 - 28 November 2026
+            Join us for ICSISDG 2027 - 16-17 January 2027
           </p>
         </div>
       </section>
@@ -972,15 +984,16 @@ function Registration() {
                 Goals
               </span>
               , to be held on{" "}
-              <span className="font-bold text-red-800">
-                16-17 January 2027
-              </span>
+              <span className="font-bold text-red-800">16-17 January 2027</span>
               .
             </p>
           </div>
 
           {/* Registration Category and Fees - Indian Delegates Table */}
-          <div className="flex flex-col lg:flex-row items-center lg:items-center justify-center gap-10">
+          <div
+            ref={feesSectionRef}
+            className="flex flex-col lg:flex-row items-center lg:items-center justify-center gap-10 scroll-mt-24"
+          >
             <div className="w-full max-w-xl rounded-2xl overflow-hidden bg-white shadow-lg border border-gray-100">
               <div className="bg-gradient-to-r from-red-900 to-red-950 px-8 py-6">
                 <h3 className="text-2xl font-bold text-white text-center">
@@ -1033,7 +1046,6 @@ function Registration() {
               </p>
             </div>
           </div>
-
 
           {/* Notes */}
           <div className="bg-yellow-50 border-l-4 border-yellow-400 rounded-lg p-8 mt-10">

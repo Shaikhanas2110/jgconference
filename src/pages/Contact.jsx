@@ -806,7 +806,7 @@ function Contact() {
                   <div>
                     <p className="font-semibold text-gray-800">Phone</p>
                     <p className="text-gray-600">
-                      +91 94090 56589<br></br>+91 79841 14602
+                      +91 94090 56589<br></br>+91 89808 97286
                     </p>
                   </div>
                 </div>
