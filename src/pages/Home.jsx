@@ -556,6 +556,7 @@ function Home() {
               className="absolute left-0 right-0 h-1 bg-yellow-400"
               style={{ top: "8px" }}
             ></div>
+            
             <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4 lg:gap-3">
               {[
                 ["15 Dec 2026", "Submission Deadline", true],
